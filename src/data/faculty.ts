@@ -70,8 +70,6 @@ const facultyRoster: FacultyMember[] = [
     homepage: 'https://iitgn.ac.in/faculty/cse/fac-ajay-singh',
     areaFocus: {
       systems: 'Scalable synchronization, concurrent computing, and efficient memory management.',
-      theory: 'Concurrent data structures and algorithms.',
-      ai: 'Parallelism and concurrency in ML systems.',
     },
     links: [
       { type: 'website', label: 'Personal website', url: 'https://sites.google.com/view/aajayssingh/home' },

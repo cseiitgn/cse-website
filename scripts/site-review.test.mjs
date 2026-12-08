@@ -192,7 +192,9 @@ test("faculty groups retain the stream corrections supplied by Nipun", () => {
   assert.ok(!theory.includes("Manisha Padala"));
   for (const name of ["Anup Kalbalia", "Manisha Padala", "Nipun Batra"]) assert.ok(!systems.includes(name), name);
   for (const name of ["Manisha Padala", "Nipun Batra"]) assert.ok(ai.includes(name), name);
-  for (const group of [systems, theory, ai]) assert.ok(group.includes("Ajay Singh"));
+  assert.ok(systems.includes("Ajay Singh"));
+  assert.ok(!theory.includes("Ajay Singh"));
+  assert.ok(!ai.includes("Ajay Singh"));
 });
 
 test("changelog has a dated email summary and working links", () => {
