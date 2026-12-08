@@ -189,10 +189,10 @@ test("faculty groups retain the stream corrections supplied by Nipun", () => {
   const names = (slug) => walk(parse(read(`dist/research/${slug}/index.html`)), (n) => n.tagName === "h3").map(content);
   const theory = names("theory"), systems = names("systems"), ai = names("ai");
   assert.ok(theory.includes("Anup Kalbalia"));
-  for (const name of ["Ajay Singh", "Manisha Padala"]) assert.ok(!theory.includes(name), name);
+  assert.ok(!theory.includes("Manisha Padala"));
   for (const name of ["Anup Kalbalia", "Manisha Padala", "Nipun Batra"]) assert.ok(!systems.includes(name), name);
   for (const name of ["Manisha Padala", "Nipun Batra"]) assert.ok(ai.includes(name), name);
-  assert.ok(systems.includes("Ajay Singh"));
+  for (const group of [systems, theory, ai]) assert.ok(group.includes("Ajay Singh"));
 });
 
 test("changelog has a dated email summary and working links", () => {
