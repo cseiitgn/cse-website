@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const OUTPUT_PATH = path.resolve(
@@ -10,6 +10,22 @@ const MAX_RETRIES = 6;
 const USER_AGENT = "cse-website-publication-ingest/0.1 (https://iitgn.ac.in/)";
 
 const CAREER_FACULTY = [
+  {
+    id: "adithya-kumar",
+    name: "Adithya Kumar",
+    category: "core",
+    dblpPid: "126/6464",
+    // DBLP combines two researchers under this PID.
+    excludeOrcid: "0000-0002-5614-8878",
+    defaultAreas: ["systems"],
+  },
+  {
+    id: "ajay-singh",
+    name: "Ajay Singh",
+    category: "core",
+    dblpPid: "91/3010-2",
+    defaultAreas: ["systems"],
+  },
   {
     id: "rajat-moona",
     name: "Rajat Moona",
@@ -85,6 +101,8 @@ const CAREER_FACULTY = [
     name: "Yogesh Kumar Meena",
     category: "core",
     dblpPid: "66/10604",
+    // New record from the MNIT Jaipur coauthor group; existing entries are under faculty review.
+    excludeKeys: ["journals/mta/JainGMJ26"],
     defaultAreas: ["hci", "ai"],
   },
   {
@@ -606,11 +624,24 @@ async function main() {
 
     const url = `https://dblp.org/pid/${faculty.dblpPid}.xml`;
     console.log(`Fetching ${faculty.name}: ${url}`);
-    const xml = await fetchText(url);
+    const profileDir = process.env.DBLP_PROFILE_DIR;
+    const xml = profileDir
+      ? await readFile(path.join(profileDir, faculty.dblpPid + ".xml"), "utf8")
+      : await fetchText(url);
     const profile = parsePerson(xml, faculty);
+    const records = parsePublications(xml);
+    if (
+      !profile.dblpName ||
+      !records.length ||
+      records.length !== profile.dblpPublicationCount
+    ) {
+      throw new Error(
+        `Incomplete DBLP export for ${faculty.name} (${records.length} records)`,
+      );
+    }
     facultyProfiles.push(profile);
 
-    for (const publication of parsePublications(xml)) {
+    for (const publication of records) {
       const contributors = [...publication.authors, ...publication.editors];
       const facultyIds = contributors
         .map((author) => facultyByPid.get(author.pid)?.id)
@@ -619,10 +650,23 @@ async function main() {
       if (!facultyIds.includes(faculty.id)) {
         facultyIds.push(faculty.id);
       }
+      const accepted = facultyIds.filter((id) => {
+        const member = CAREER_FACULTY.find((member) => member.id === id);
+        if (member.excludeKeys?.includes(publication.dblpKey)) return false;
+        return (
+          !member.excludeOrcid ||
+          !contributors.some(
+            (author) =>
+              author.pid === member.dblpPid &&
+              author.orcid === member.excludeOrcid,
+          )
+        );
+      });
+      if (!accepted.length) continue;
 
       const normalized = {
         ...publication,
-        facultyIds: [...new Set(facultyIds)].sort(),
+        facultyIds: [...new Set(accepted)].sort(),
       };
       normalized.areaKeywords = classifyAreas(
         normalized,
@@ -636,7 +680,7 @@ async function main() {
       );
     }
 
-    await sleep(REQUEST_DELAY_MS);
+    if (!profileDir) await sleep(REQUEST_DELAY_MS);
   }
 
   const publications = [...publicationsByKey.values()]
@@ -653,7 +697,9 @@ async function main() {
     source: {
       name: "dblp",
       api: "https://dblp.org/pid/{pid}.xml",
-      note: "Generated from DBLP PID XML exports for non-visiting/non-guest faculty.",
+      note: process.env.DBLP_PROFILE_DIR
+        ? "Generated from the DBLP XML dataset using configured person keys."
+        : "Generated from DBLP person XML exports.",
     },
     areaKeywordVocabulary: AREA_RULES.map((rule) => rule.area),
     careerFacultyScope: ["core", "affiliated", "teaching", "practice"],
