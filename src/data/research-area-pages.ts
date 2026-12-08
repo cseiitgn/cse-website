@@ -625,6 +625,21 @@ export const RESEARCH_AREAS: Record<ResearchAreaSlug, ResearchAreaPage> = {
     ],
     publications: [
       {
+        title: 'Concurrent Balanced Augmented Trees',
+        detail: 'PPoPP 2026 · Multicore data structures.',
+        href: 'https://doi.org/10.1145/3774934.3786437',
+      },
+      {
+        title: 'Sharded Elimination and Combining for Highly-Efficient Concurrent Stacks',
+        detail: 'PPoPP 2026 · Scalable synchronization and coordination.',
+        href: 'https://doi.org/10.1145/3774934.3786458',
+      },
+      {
+        title: 'Publish on Ping: A Better Way to Publish Reservations in Memory Reclamation for Concurrent Data Structures',
+        detail: 'PPoPP 2025 · Efficient memory management.',
+        href: 'https://doi.org/10.1145/3710848.3710890',
+      },
+      {
         title: 'MCP-Diag: A Deterministic, Protocol-Driven Architecture for AI-Native Network Diagnostics',
         detail: 'COMSNETS 2026 - AI-native network diagnostics.',
       },

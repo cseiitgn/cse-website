@@ -55,6 +55,7 @@ export const RESEARCH_GROUPS = definitions.map((group) => {
         name,
         title: member?.designation ?? existing?.title ?? "",
         focus:
+          member?.areaFocus?.[group.slug] ||
           member?.researchInterests?.slice(0, 3).join("; ") ||
           existing?.focus ||
           "",

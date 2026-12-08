@@ -1,6 +1,6 @@
 import officialPortraits from './official-portraits.json';
 import supplementaryPortraits from './supplementary-portraits.json';
-import { FACULTY_ALLOCATIONS, validateAllocationCoverage } from './faculty-allocations';
+import { FACULTY_ALLOCATIONS, validateAllocationCoverage, type ResearchGroupSlug } from './faculty-allocations';
 
 export type FacultyCategory =
   | 'core'
@@ -41,6 +41,7 @@ export interface FacultyMember {
   imageWidth?: number;
   imageHeight?: number;
   researchInterests?: string[];
+  areaFocus?: Partial<Record<ResearchGroupSlug, string>>;
   homepage?: string;
   links?: FacultyProfileLink[];
 }
@@ -67,6 +68,16 @@ const facultyRoster: FacultyMember[] = [
     primaryDepartment: 'Computer Science and Engineering',
     researchAreas: [],
     homepage: 'https://iitgn.ac.in/faculty/cse/fac-ajay-singh',
+    areaFocus: {
+      systems: 'Scalable synchronization, concurrent computing, and efficient memory management.',
+      theory: 'Concurrent data structures and algorithms.',
+      ai: 'Parallelism and concurrency in ML systems.',
+    },
+    links: [
+      { type: 'website', label: 'Personal website', url: 'https://sites.google.com/view/aajayssingh/home' },
+      { type: 'scholar', label: 'Google Scholar', url: 'https://scholar.google.com/citations?user=eS343qUAAAAJ&hl=en' },
+      { type: 'dblp', label: 'DBLP', url: 'https://dblp.org/pid/91/3010-2.html' },
+    ],
   },
   {
     name: 'Joycee M. Mekie',
