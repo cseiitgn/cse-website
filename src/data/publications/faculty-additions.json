@@ -1,0 +1,148 @@
+[
+  {
+    "doi": "10.1145/3768633.3770129",
+    "title": "Muteract: Interactive and Iterative Prompt Mutation Interface for LLM Developers and Evaluators",
+    "authors": ["Yogesh Kumar Meena", "Shouvick Mondal", "Mukul Paras Potta"],
+    "year": 2025,
+    "type": "conference",
+    "venue": "IndiaHCI",
+    "facultyIds": ["shouvick-mondal", "yogesh-kumar-meena"],
+    "areaKeywords": ["ai", "hci"]
+  },
+  {
+    "doi": "10.1145/3768633.3770133",
+    "title": "Design and Evaluation of a Multimodal Elevator System with Gaze and Multilingual Voice Controls",
+    "authors": ["Ramanand", "Yogesh Kumar Meena"],
+    "year": 2025,
+    "type": "conference",
+    "venue": "IndiaHCI",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  },
+  {
+    "doi": "10.1145/3768633.3770136",
+    "title": "Adaptive Text Inputs: Contextual Hint-Text Generation for Enhancing Mobile Apps Accessibility using Text-to-Text Transformer Language Models and Q-learning",
+    "authors": ["Sanvi Shukla", "Yogesh Kumar Meena"],
+    "year": 2025,
+    "type": "conference",
+    "venue": "IndiaHCI",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["ai", "hci"]
+  },
+  {
+    "doi": "10.1007/978-3-031-66656-8_6",
+    "title": "High-Level Framework in Wearable Exosuits Involving Virtual Reality and Human–Robot Intent Interaction for Gait Intervention",
+    "authors": [
+      "Yogesh Singh",
+      "Akshayraj B. Shinde",
+      "Syed Mohd Faraz",
+      "Rhitosparsha Baishya",
+      "Yogesh K. Meena",
+      "Vineet Vashista"
+    ],
+    "year": 2024,
+    "type": "book-chapter",
+    "venue": "Discovering the Frontiers of Human-Robot Interaction",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  },
+  {
+    "doi": "10.1038/s41598-023-37233-7",
+    "title": "An automatic and personalized recommendation modelling in activity eCoaching with deep learning and ontology",
+    "authors": [
+      "Ayan Chatterjee",
+      "Andreas Prinz",
+      "Michael Alexander Riegler",
+      "Yogesh Kumar Meena"
+    ],
+    "year": 2023,
+    "type": "journal",
+    "venue": "Scientific Reports",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["ai", "hci"]
+  },
+  {
+    "doi": "10.1186/s12913-022-08441-0",
+    "title": "ProHealth eCoach: user-centered design and development of an eCoach app to promote healthy lifestyle with personalized activity recommendations",
+    "authors": [
+      "Ayan Chatterjee",
+      "Andreas Prinz",
+      "Martin Gerdes",
+      "Santiago Martinez",
+      "Nibedita Pahari",
+      "Yogesh Kumar Meena"
+    ],
+    "year": 2022,
+    "type": "journal",
+    "venue": "BMC Health Services Research",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  },
+  {
+    "doi": "10.1109/tnsre.2019.2908125",
+    "title": "Brain–Machine Interface-Driven Post-Stroke Upper-Limb Functional Recovery Correlates With Beta-Band Mediated Cortical Networks",
+    "authors": [
+      "Dheeraj Rathee",
+      "Anirban Chowdhury",
+      "Yogesh Kumar Meena",
+      "Ashish Dutta",
+      "Suzanne McDonough",
+      "Girijesh Prasad"
+    ],
+    "year": 2019,
+    "type": "journal",
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  },
+  {
+    "doi": "10.1016/j.jneumeth.2018.11.010",
+    "title": "An EEG-EMG correlation-based brain-computer interface for hand orthosis supported neuro-rehabilitation",
+    "authors": [
+      "Anirban Chowdhury",
+      "Haider Raza",
+      "Yogesh Kumar Meena",
+      "Ashish Dutta",
+      "Girijesh Prasad"
+    ],
+    "year": 2019,
+    "type": "journal",
+    "venue": "Journal of Neuroscience Methods",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  },
+  {
+    "doi": "10.14236/ewic/hci2018.148",
+    "title": "A Hindi Virtual Keyboard Interface with Multimodal Feedback: A Case Study with a Dyslexic Child",
+    "authors": [
+      "Yogesh Kumar Meena",
+      "Anirban Chowdhury",
+      "Ujjwal Sharma",
+      "Hubert Cecotti",
+      "Braj Bhushan",
+      "Ashish Dutta",
+      "Girijesh Prasad"
+    ],
+    "year": 2018,
+    "type": "conference",
+    "venue": "British HCI Conference",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  },
+  {
+    "doi": "10.1109/tnsre.2018.2814826",
+    "title": "Toward Optimization of Gaze-Controlled Human–Computer Interaction: Application to Hindi Virtual Keyboard for Stroke Patients",
+    "authors": [
+      "Yogesh Kumar Meena",
+      "Hubert Cecotti",
+      "Kongfatt Wong-Lin",
+      "Ashish Dutta",
+      "Girijesh Prasad"
+    ],
+    "year": 2018,
+    "type": "journal",
+    "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+    "facultyIds": ["yogesh-kumar-meena"],
+    "areaKeywords": ["hci"]
+  }
+]

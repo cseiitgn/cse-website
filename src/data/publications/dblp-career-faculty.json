@@ -3419,53 +3419,6 @@
       "areaKeywords": ["theory"]
     },
     {
-      "id": "journals/mta/GargGJMGC25",
-      "dblpKey": "journals/mta/GargGJMGC25",
-      "title": "A novel dominating set and centrality based graph convolutional network for node classification.",
-      "year": 2025,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Multim. Tools Appl.",
-      "pages": "12979-13004",
-      "volume": "84",
-      "number": "14",
-      "authors": [
-        {
-          "name": "Neeraj Garg",
-          "pid": "173/9321"
-        },
-        {
-          "name": "Sneha Garg",
-          "pid": "190/3641",
-          "orcid": "0000-0002-0671-1140"
-        },
-        {
-          "name": "Mahipal Jadeja",
-          "pid": "167/4893"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/mta/GargGJMGC25",
-        "ee": ["https://doi.org/10.1007/s11042-024-19525-w"],
-        "doi": "10.1007/s11042-024-19525-w"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "systems", "theory"]
-    },
-    {
       "id": "conf/icse/KancherlaB25",
       "dblpKey": "conf/icse/KancherlaB25",
       "title": "A Unified Browser-Based Consent Management Framework.",
@@ -3693,45 +3646,6 @@
       },
       "facultyIds": ["shanmuganathan-raman"],
       "areaKeywords": ["ai", "hci"]
-    },
-    {
-      "id": "journals/isci/NahtaCMG25",
-      "dblpKey": "journals/isci/NahtaCMG25",
-      "title": "CF-MGAN: Collaborative filtering with metadata-aware generative adversarial networks for top-N recommendation.",
-      "year": 2025,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Inf. Sci.",
-      "pages": "121337",
-      "volume": "689",
-      "authors": [
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/isci/NahtaCMG25",
-        "ee": ["https://doi.org/10.1016/j.ins.2024.121337"],
-        "doi": "10.1016/j.ins.2024.121337"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "systems"]
     },
     {
       "id": "journals/corr/abs-2502-16901",
@@ -4045,7 +3959,7 @@
       "dblpKey": "data/12/AliVDKKDMSKR25",
       "title": "COT-AD:COTTON ANALYSIS DATASET.",
       "year": 2025,
-      "type": "other",
+      "type": "data",
       "entryType": "data",
       "venue": "IEEE DataPort",
       "authors": [
@@ -4166,44 +4080,6 @@
         "arxiv": "https://doi.org/10.48550/arXiv.2512.24073"
       },
       "facultyIds": ["sameer-g-kulkarni"],
-      "areaKeywords": ["systems"]
-    },
-    {
-      "id": "journals/corr/abs-2508-16223",
-      "dblpKey": "journals/corr/abs-2508-16223",
-      "title": "Dac-Fake: A Divide and Conquer Framework for Detecting Fake News on Social Media.",
-      "year": 2025,
-      "type": "preprint",
-      "entryType": "article",
-      "venue": "CoRR",
-      "volume": "abs/2508.16223",
-      "authors": [
-        {
-          "name": "Mayank Kumar Jain",
-          "pid": "365/5534",
-          "orcid": "0000-0002-5451-5339"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        },
-        {
-          "name": "Nishant Jain",
-          "pid": "126/3493"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/corr/abs-2508-16223",
-        "ee": ["https://doi.org/10.48550/arXiv.2508.16223"],
-        "doi": "10.48550/arXiv.2508.16223",
-        "arxiv": "https://doi.org/10.48550/arXiv.2508.16223"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
       "areaKeywords": ["systems"]
     },
     {
@@ -4392,42 +4268,6 @@
       },
       "facultyIds": ["krishna-prasad-miyapuram", "shanmuganathan-raman"],
       "areaKeywords": ["hci"]
-    },
-    {
-      "id": "journals/eswa/UpadhyayMC25",
-      "dblpKey": "journals/eswa/UpadhyayMC25",
-      "title": "EJMACC: Emotion Aided a Joint Learning Approach for Multi-aspect Crisis Event Classification.",
-      "year": 2025,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Expert Syst. Appl.",
-      "pages": "127597",
-      "volume": "282",
-      "authors": [
-        {
-          "name": "Abhishek Upadhyay",
-          "pid": "69/10558",
-          "orcid": "0000-0003-1927-6739"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Satyendra Singh Chouhan",
-          "pid": "152/3715",
-          "orcid": "0000-0002-0280-7364"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/eswa/UpadhyayMC25",
-        "ee": ["https://doi.org/10.1016/j.eswa.2025.127597"],
-        "doi": "10.1016/j.eswa.2025.127597"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "journals/corr/abs-2507-01853",
@@ -4659,41 +4499,6 @@
       },
       "facultyIds": ["balagopal-komarath"],
       "areaKeywords": ["theory"]
-    },
-    {
-      "id": "journals/snam/JainGM25",
-      "dblpKey": "journals/snam/JainGM25",
-      "title": "Hybrid CNN-BiLSTM model with HHO feature selection for enhanced fake news detection.",
-      "year": 2025,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Soc. Netw. Anal. Min.",
-      "pages": "43",
-      "volume": "15",
-      "number": "1",
-      "authors": [
-        {
-          "name": "Mayank Kumar Jain",
-          "pid": "365/5534",
-          "orcid": "0000-0002-5451-5339"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/snam/JainGM25",
-        "ee": ["https://doi.org/10.1007/s13278-025-01455-6"],
-        "doi": "10.1007/s13278-025-01455-6"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "conf/focs/Gupta25",
@@ -6705,41 +6510,6 @@
       "areaKeywords": ["ai", "systems"]
     },
     {
-      "id": "journals/mta/JainGM25",
-      "dblpKey": "journals/mta/JainGM25",
-      "title": "UcConvoNet: unifying customised features for deep CNN-based fake news detection.",
-      "year": 2025,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Multim. Tools Appl.",
-      "pages": "46521-46552",
-      "volume": "84",
-      "number": "38",
-      "authors": [
-        {
-          "name": "Mayank Kumar Jain",
-          "pid": "365/5534",
-          "orcid": "0000-0002-5451-5339"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/mta/JainGM25",
-        "ee": ["https://doi.org/10.1007/s11042-025-20992-y"],
-        "doi": "10.1007/s11042-025-20992-y"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
-    },
-    {
       "id": "journals/corr/abs-2512-07712",
       "dblpKey": "journals/corr/abs-2512-07712",
       "title": "UnCageNet: Tracking and Pose Estimation of Caged Animal.",
@@ -7719,41 +7489,6 @@
       "areaKeywords": ["ai", "data-science"]
     },
     {
-      "id": "journals/mta/JainGM24",
-      "dblpKey": "journals/mta/JainGM24",
-      "title": "ConFake: fake news identification using content based features.",
-      "year": 2024,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Multim. Tools Appl.",
-      "pages": "8729-8755",
-      "volume": "83",
-      "number": "3",
-      "authors": [
-        {
-          "name": "Mayank Kumar Jain",
-          "pid": "365/5534",
-          "orcid": "0000-0002-5451-5339"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/mta/JainGM24",
-        "ee": ["https://doi.org/10.1007/s11042-023-15792-1"],
-        "doi": "10.1007/s11042-023-15792-1"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
-    },
-    {
       "id": "conf/eacl/BeniwalDS24",
       "dblpKey": "conf/eacl/BeniwalDS24",
       "title": "Cross-lingual Editing in Multilingual Language Models.",
@@ -7857,45 +7592,6 @@
       },
       "facultyIds": ["sameer-g-kulkarni"],
       "areaKeywords": ["systems"]
-    },
-    {
-      "id": "journals/csr/NahtaCMG24",
-      "dblpKey": "journals/csr/NahtaCMG24",
-      "title": "Deep learning with the generative models for recommender systems: A survey.",
-      "year": 2024,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Comput. Sci. Rev.",
-      "pages": "100646",
-      "volume": "53",
-      "authors": [
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173",
-          "orcid": "0000-0003-0193-4297"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/csr/NahtaCMG24",
-        "ee": ["https://doi.org/10.1016/j.cosrev.2024.100646"],
-        "doi": "10.1016/j.cosrev.2024.100646"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "conf/lcn/SelvamK24",
@@ -8300,44 +7996,6 @@
       },
       "facultyIds": ["manu-awasthi"],
       "areaKeywords": ["data-science", "systems"]
-    },
-    {
-      "id": "journals/asc/ChauhanSNM24",
-      "dblpKey": "journals/asc/ChauhanSNM24",
-      "title": "Hierarchical attention for aspect extraction using LSTM in fine-grained sentiment analysis and evaluation.",
-      "year": 2024,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Appl. Soft Comput.",
-      "pages": "112408",
-      "volume": "167",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        },
-        {
-          "name": "Akash Saxena",
-          "pid": "73/2310",
-          "orcid": "0000-0002-1820-8024"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/asc/ChauhanSNM24",
-        "ee": ["https://doi.org/10.1016/j.asoc.2024.112408"],
-        "doi": "10.1016/j.asoc.2024.112408"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "conf/coling/GhoshBG0024",
@@ -9807,42 +9465,6 @@
       "areaKeywords": ["hci"]
     },
     {
-      "id": "conf/icccnt/ChauhanGNM24",
-      "dblpKey": "conf/icccnt/ChauhanGNM24",
-      "title": "Refined Neural Attention Network for Aspect Phrases Retrieval in Opinion Mining.",
-      "year": 2024,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "ICCCNT",
-      "pages": "1-7",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        },
-        {
-          "name": "Neeraj Garg",
-          "pid": "173/9321"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/icccnt/ChauhanGNM24",
-        "ee": ["https://doi.org/10.1109/ICCCNT61001.2024.10724658"],
-        "doi": "10.1109/ICCCNT61001.2024.10724658"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "data-science", "systems"]
-    },
-    {
       "id": "journals/corr/abs-2402-11997",
       "dblpKey": "journals/corr/abs-2402-11997",
       "title": "Remember This Event That Year? Assessing Temporal Information and Reasoning in Large Language Models.",
@@ -10014,41 +9636,6 @@
       },
       "facultyIds": ["neeldhara-misra"],
       "areaKeywords": ["ai", "theory"]
-    },
-    {
-      "id": "journals/eswa/UpadhyayMC24",
-      "dblpKey": "journals/eswa/UpadhyayMC24",
-      "title": "SatCoBiLSTM: Self-attention based hybrid deep learning framework for crisis event detection in social media.",
-      "year": 2024,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Expert Syst. Appl.",
-      "pages": "123604",
-      "volume": "249",
-      "authors": [
-        {
-          "name": "Abhishek Upadhyay",
-          "pid": "69/10558",
-          "orcid": "0000-0003-1927-6739"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173",
-          "orcid": "0000-0003-0193-4297"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/eswa/UpadhyayMC24",
-        "ee": ["https://doi.org/10.1016/j.eswa.2024.123604"],
-        "doi": "10.1016/j.eswa.2024.123604"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "journals/corr/abs-2402-13796",
@@ -10258,43 +9845,6 @@
       },
       "facultyIds": ["shanmuganathan-raman"],
       "areaKeywords": ["ai"]
-    },
-    {
-      "id": "conf/icccnt/ChauhanUNM24",
-      "dblpKey": "conf/icccnt/ChauhanUNM24",
-      "title": "Sentiment Analysis on Customer Opinions: A Study.",
-      "year": 2024,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "ICCCNT",
-      "pages": "1-7",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        },
-        {
-          "name": "Abhishek Upadhyay",
-          "pid": "69/10558",
-          "orcid": "0000-0003-1927-6739"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/icccnt/ChauhanUNM24",
-        "ee": ["https://doi.org/10.1109/ICCCNT61001.2024.10725783"],
-        "doi": "10.1109/ICCCNT61001.2024.10725783"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "conf/aaai/Malaviya0C24",
@@ -11158,39 +10708,6 @@
       "areaKeywords": ["theory"]
     },
     {
-      "id": "journals/eaai/SharmaGM23",
-      "dblpKey": "journals/eaai/SharmaGM23",
-      "title": "An anatomization of research paper recommender system: Overview, approaches and challenges.",
-      "year": 2023,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Eng. Appl. Artif. Intell.",
-      "pages": "105641",
-      "volume": "118",
-      "authors": [
-        {
-          "name": "Ritu Sharma",
-          "pid": "17/4920"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/eaai/SharmaGM23",
-        "ee": ["https://doi.org/10.1016/j.engappai.2022.105641"],
-        "doi": "10.1016/j.engappai.2022.105641"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
-    },
-    {
       "id": "conf/ispass/GlintJAM23",
       "dblpKey": "conf/ispass/GlintJAM23",
       "title": "Analysis of Conventional, Near-Memory, and In-Memory DNN Accelerators.",
@@ -11265,45 +10782,6 @@
       "areaKeywords": ["systems"]
     },
     {
-      "id": "journals/csr/ChauhanNMG23",
-      "dblpKey": "journals/csr/ChauhanNMG23",
-      "title": "Aspect based sentiment analysis using deep learning approaches: A survey.",
-      "year": 2023,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Comput. Sci. Rev.",
-      "pages": "100576",
-      "volume": "49",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173",
-          "orcid": "0000-0003-0193-4297"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/csr/ChauhanNMG23",
-        "ee": ["https://doi.org/10.1016/j.cosrev.2023.100576"],
-        "doi": "10.1016/j.cosrev.2023.100576"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
-    },
-    {
       "id": "conf/comad/RohiraCDM23",
       "dblpKey": "conf/comad/RohiraCDM23",
       "title": "Automatic Epilepsy Detection from EEG signals.",
@@ -11342,38 +10820,6 @@
       },
       "facultyIds": ["krishna-prasad-miyapuram"],
       "areaKeywords": ["ai", "hci"]
-    },
-    {
-      "id": "conf/cit/JainGM23",
-      "dblpKey": "conf/cit/JainGM23",
-      "title": "Classification of Events Tweets Using Machine Learning.",
-      "year": 2023,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "OCIT",
-      "pages": "592-597",
-      "authors": [
-        {
-          "name": "Tarun Jain",
-          "pid": "88/6740"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/cit/JainGM23",
-        "ee": ["https://doi.org/10.1109/OCIT59427.2023.10431052"],
-        "doi": "10.1109/OCIT59427.2023.10431052"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "conf/aaai/DamlePG23",
@@ -11606,43 +11052,6 @@
       },
       "facultyIds": ["nipun-batra"],
       "areaKeywords": ["ai", "data-science", "systems"]
-    },
-    {
-      "id": "conf/icccnt/ChauhanGNM23",
-      "dblpKey": "conf/icccnt/ChauhanGNM23",
-      "title": "Deep Learning Model to Improve Teaching-Learning Process using Sentiment Analysis.",
-      "year": 2023,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "ICCCNT",
-      "pages": "1-6",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        },
-        {
-          "name": "Neeraj Garg",
-          "pid": "173/9321"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/icccnt/ChauhanGNM23",
-        "ee": ["https://doi.org/10.1109/ICCCNT56998.2023.10306886"],
-        "doi": "10.1109/ICCCNT56998.2023.10306886"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "journals/thms/MeenaCBDP23",
@@ -14205,47 +13614,6 @@
       "areaKeywords": ["systems"]
     },
     {
-      "id": "journals/mta/ChauhanMGN22",
-      "dblpKey": "journals/mta/ChauhanMGN22",
-      "title": "A mixed unsupervised method for aspect extraction using BERT.",
-      "year": 2022,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Multim. Tools Appl.",
-      "pages": "31881-31906",
-      "volume": "81",
-      "number": "22",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173",
-          "orcid": "0000-0003-0193-4297"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/mta/ChauhanMGN22",
-        "ee": ["https://doi.org/10.1007/s11042-022-13023-7"],
-        "doi": "10.1007/s11042-022-13023-7"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
-    },
-    {
       "id": "conf/aaai/PatelPPS022",
       "dblpKey": "conf/aaai/PatelPPS022",
       "title": "Accurate and Scalable Gaussian Processes for Fine-Grained Air Quality Inference.",
@@ -15306,40 +14674,6 @@
       },
       "facultyIds": ["manisha-padala"],
       "areaKeywords": ["ai", "data-science"]
-    },
-    {
-      "id": "journals/asc/SrivastavaMS22",
-      "dblpKey": "journals/asc/SrivastavaMS22",
-      "title": "Forecasting on Covid-19 infection waves using a rough set filter driven moving average models.",
-      "year": 2022,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Appl. Soft Comput.",
-      "pages": "109750",
-      "volume": "131",
-      "authors": [
-        {
-          "name": "Saurabh Ranjan Srivastava",
-          "pid": "309/8222"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Girdhari Singh",
-          "pid": "138/1559"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/asc/SrivastavaMS22",
-        "ee": ["https://doi.org/10.1016/j.asoc.2022.109750"],
-        "doi": "10.1016/j.asoc.2022.109750"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "journals/corr/abs-2208-13079",
@@ -17412,45 +16746,6 @@
       "areaKeywords": ["systems"]
     },
     {
-      "id": "journals/eswa/NahtaMGC21",
-      "dblpKey": "journals/eswa/NahtaMGC21",
-      "title": "A hybrid neural variational CF-NADE for collaborative filtering using abstraction and generation.",
-      "year": 2021,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Expert Syst. Appl.",
-      "pages": "115047",
-      "volume": "179",
-      "authors": [
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/eswa/NahtaMGC21",
-        "ee": ["https://doi.org/10.1016/j.eswa.2021.115047"],
-        "doi": "10.1016/j.eswa.2021.115047"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
-    },
-    {
       "id": "conf/brain/YadavM21",
       "dblpKey": "conf/brain/YadavM21",
       "title": "A Novel Approach Towards Early Detection of Alzheimer's Disease Using Deep Learning on Magnetic Resonance Images.",
@@ -18537,49 +17832,6 @@
         "doi": "10.1007/978-3-030-92238-2_46"
       },
       "facultyIds": ["manisha-padala"],
-      "areaKeywords": ["ai", "data-science"]
-    },
-    {
-      "id": "journals/mta/NahtaMGC21",
-      "dblpKey": "journals/mta/NahtaMGC21",
-      "title": "Embedding metadata using deep collaborative filtering to address the cold start problem for the rating prediction task.",
-      "year": 2021,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Multim. Tools Appl.",
-      "pages": "18553-18581",
-      "volume": "80",
-      "number": "12",
-      "authors": [
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/mta/NahtaMGC21",
-        "ee": [
-          "https://doi.org/10.1007/s11042-021-10529-4",
-          "https://www.wikidata.org/entity/Q122278337"
-        ],
-        "doi": "10.1007/s11042-021-10529-4"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
       "areaKeywords": ["ai", "data-science"]
     },
     {
@@ -20886,41 +20138,6 @@
       "areaKeywords": ["ai", "data-science"]
     },
     {
-      "id": "journals/asc/SrivastavaMS21",
-      "dblpKey": "journals/asc/SrivastavaMS21",
-      "title": "The landscape of soft computing applications for terrorism analysis: A review.",
-      "year": 2021,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Appl. Soft Comput.",
-      "pages": "107977",
-      "volume": "113",
-      "number": "Part",
-      "authors": [
-        {
-          "name": "Saurabh Ranjan Srivastava",
-          "pid": "309/8222"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Girdhari Singh",
-          "pid": "138/1559"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/asc/SrivastavaMS21",
-        "ee": ["https://doi.org/10.1016/j.asoc.2021.107977"],
-        "doi": "10.1016/j.asoc.2021.107977"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
-    },
-    {
       "id": "conf/systor/ChangKS21",
       "dblpKey": "conf/systor/ChangKS21",
       "title": "To move or not to move?: page migration for irregular applications in over-subscribed GPU memory systems with DynaMap.",
@@ -21112,45 +20329,6 @@
       },
       "facultyIds": ["mayank-singh"],
       "areaKeywords": ["ai", "data-science"]
-    },
-    {
-      "id": "journals/isci/NahtaMGC21",
-      "dblpKey": "journals/isci/NahtaMGC21",
-      "title": "Two-step hybrid collaborative filtering using deep variational Bayesian autoencoders.",
-      "year": 2021,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Inf. Sci.",
-      "pages": "136-154",
-      "volume": "562",
-      "authors": [
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/isci/NahtaMGC21",
-        "ee": ["https://doi.org/10.1016/j.ins.2021.01.083"],
-        "doi": "10.1016/j.ins.2021.01.083"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "journals/pacmhci/AdhikaryPSBSBG21",
@@ -21466,45 +20644,6 @@
       },
       "facultyIds": ["nipun-batra"],
       "areaKeywords": ["systems"]
-    },
-    {
-      "id": "journals/eswa/ChauhanMGN20",
-      "dblpKey": "journals/eswa/ChauhanMGN20",
-      "title": "A two-step hybrid unsupervised model with attention mechanism for aspect extraction.",
-      "year": 2020,
-      "type": "journal",
-      "entryType": "article",
-      "venue": "Expert Syst. Appl.",
-      "pages": "113673",
-      "volume": "161",
-      "authors": [
-        {
-          "name": "Ganpat Singh Chauhan",
-          "pid": "276/9173"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605"
-        },
-        {
-          "name": "Ravi Nahta",
-          "pid": "276/7718",
-          "orcid": "0000-0001-7085-9230"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/eswa/ChauhanMGN20",
-        "ee": ["https://doi.org/10.1016/j.eswa.2020.113673"],
-        "doi": "10.1016/j.eswa.2020.113673"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "conf/comad/NarayananAB20",
@@ -28184,90 +27323,6 @@
       "areaKeywords": ["data-science", "hci"]
     },
     {
-      "id": "conf/pakdd/KumarBMRL18",
-      "dblpKey": "conf/pakdd/KumarBMRL18",
-      "title": "Automating Reading Comprehension by Generating Question and Answer Pairs.",
-      "year": 2018,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "PAKDD (3)",
-      "pages": "335-348",
-      "authors": [
-        {
-          "name": "Vishwajeet Kumar",
-          "pid": "134/6673",
-          "orcid": "0000-0002-5783-5207"
-        },
-        {
-          "name": "Kireeti Boorla",
-          "pid": "217/1629"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Ganesh Ramakrishnan",
-          "pid": "r/GaneshRamakrishnan"
-        },
-        {
-          "name": "Yuan-Fang Li",
-          "pid": "20/2537",
-          "orcid": "0000-0003-4651-2821"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/pakdd/KumarBMRL18",
-        "ee": ["https://doi.org/10.1007/978-3-319-93040-4_27"],
-        "doi": "10.1007/978-3-319-93040-4_27"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
-    },
-    {
-      "id": "journals/corr/abs-1803-03664",
-      "dblpKey": "journals/corr/abs-1803-03664",
-      "title": "Automating Reading Comprehension by Generating Question and Answer Pairs.",
-      "year": 2018,
-      "type": "preprint",
-      "entryType": "article",
-      "venue": "CoRR",
-      "volume": "abs/1803.03664",
-      "authors": [
-        {
-          "name": "Vishwajeet Kumar",
-          "pid": "134/6673"
-        },
-        {
-          "name": "Kireeti Boorla",
-          "pid": "217/1629"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604"
-        },
-        {
-          "name": "Ganesh Ramakrishnan",
-          "pid": "r/GaneshRamakrishnan"
-        },
-        {
-          "name": "Yuan-Fang Li",
-          "pid": "20/2537"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/journals/corr/abs-1803-03664",
-        "ee": ["https://doi.org/10.48550/arXiv.1803.03664"],
-        "doi": "10.48550/arXiv.1803.03664",
-        "arxiv": "https://doi.org/10.48550/arXiv.1803.03664"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
-    },
-    {
       "id": "journals/bigdata/BhatiaGF18",
       "dblpKey": "journals/bigdata/BhatiaGF18",
       "title": "Book Interview: Critical Infrastructures Resilience: Policy and Engineering Principles.",
@@ -30799,41 +29854,6 @@
       },
       "facultyIds": ["bireswar-das"],
       "areaKeywords": ["theory"]
-    },
-    {
-      "id": "conf/premi/SharmaGM17",
-      "dblpKey": "conf/premi/SharmaGM17",
-      "title": "Concept-Based Approach for Research Paper Recommendation.",
-      "year": 2017,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "PReMI",
-      "pages": "687-692",
-      "authors": [
-        {
-          "name": "Ritu Sharma",
-          "pid": "17/4920",
-          "orcid": "0000-0002-1782-3367"
-        },
-        {
-          "name": "Dinesh Gopalani",
-          "pid": "190/5605",
-          "orcid": "0000-0002-4424-1362"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/premi/SharmaGM17",
-        "ee": ["https://doi.org/10.1007/978-3-319-69900-4_87"],
-        "doi": "10.1007/978-3-319-69900-4_87"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "conf/iccvw/RamakrishnanPGR17",
@@ -34840,35 +33860,6 @@
       },
       "facultyIds": ["manu-awasthi"],
       "areaKeywords": ["systems"]
-    },
-    {
-      "id": "conf/icacci/YadavM16",
-      "dblpKey": "conf/icacci/YadavM16",
-      "title": "Use of fuzzy logic and wordnet for improving performance of extractive automatic text summarization.",
-      "year": 2016,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "ICACCI",
-      "pages": "2071-2077",
-      "authors": [
-        {
-          "name": "Jyoti Yadav",
-          "pid": "162/2007"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/icacci/YadavM16",
-        "ee": ["https://doi.org/10.1109/ICACCI.2016.7732356"],
-        "doi": "10.1109/ICACCI.2016.7732356"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai", "hci"]
     },
     {
       "id": "journals/corr/DanASGM16",
@@ -40448,49 +39439,6 @@
       "areaKeywords": ["data-science", "theory"]
     },
     {
-      "id": "conf/sitis/GuptaAMN11",
-      "dblpKey": "conf/sitis/GuptaAMN11",
-      "title": "A Hybrid Method of Feature Extraction for Facial Expression Recognition.",
-      "year": 2011,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "SITIS",
-      "pages": "422-425",
-      "authors": [
-        {
-          "name": "Sandeep Kumar Gupta",
-          "pid": "133/2493",
-          "orcid": "0000-0002-5911-1771"
-        },
-        {
-          "name": "ShubhLakshmi Agrwal",
-          "pid": "120/4502",
-          "orcid": "0009-0008-8935-6615"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        },
-        {
-          "name": "Neeta Nain",
-          "pid": "85/2141",
-          "orcid": "0000-0002-0550-0376"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/sitis/GuptaAMN11",
-        "ee": [
-          "https://doi.org/10.1109/SITIS.2011.64",
-          "https://doi.ieeecomputersociety.org/10.1109/SITIS.2011.64"
-        ],
-        "doi": "10.1109/SITIS.2011.64"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
-    },
-    {
       "id": "conf/iwoca/ArumugamCMPS11",
       "dblpKey": "conf/iwoca/ArumugamCMPS11",
       "title": "Algorithmic Aspects of Dominator Colorings in Graphs.",
@@ -40531,35 +39479,6 @@
       },
       "facultyIds": ["neeldhara-misra"],
       "areaKeywords": ["theory"]
-    },
-    {
-      "id": "conf/semcco/RaniM11",
-      "dblpKey": "conf/semcco/RaniM11",
-      "title": "An Efficient Feature Extraction Method for Handwritten Character Recognition.",
-      "year": 2011,
-      "type": "conference",
-      "entryType": "inproceedings",
-      "venue": "SEMCCO (2)",
-      "pages": "302-309",
-      "authors": [
-        {
-          "name": "Manju Rani",
-          "pid": "86/10603"
-        },
-        {
-          "name": "Yogesh Kumar Meena",
-          "pid": "66/10604",
-          "orcid": "0000-0001-5380-3892"
-        }
-      ],
-      "editors": [],
-      "links": {
-        "dblp": "https://dblp.org/rec/conf/semcco/RaniM11",
-        "ee": ["https://doi.org/10.1007/978-3-642-27242-4_35"],
-        "doi": "10.1007/978-3-642-27242-4_35"
-      },
-      "facultyIds": ["yogesh-kumar-meena"],
-      "areaKeywords": ["ai"]
     },
     {
       "id": "conf/wsdm/DasguptaGP11",

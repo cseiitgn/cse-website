@@ -101,8 +101,41 @@ const CAREER_FACULTY = [
     name: "Yogesh Kumar Meena",
     category: "core",
     dblpPid: "66/10604",
-    // New record from the MNIT Jaipur coauthor group; existing entries are under faculty review.
-    excludeKeys: ["journals/mta/JainGMJ26"],
+    // Shared PID. Exclude the MNIT Jaipur researcher and both versions
+    // of the IIT Bombay paper even when the DBLP record omits an ORCID.
+    excludeOrcid: "0000-0001-5380-3892",
+    excludeKeys: [
+      "journals/mta/JainGMJ26",
+      "journals/mta/GargGJMGC25",
+      "journals/isci/NahtaCMG25",
+      "journals/corr/abs-2508-16223",
+      "journals/eswa/UpadhyayMC25",
+      "journals/snam/JainGM25",
+      "journals/mta/JainGM25",
+      "journals/mta/JainGM24",
+      "journals/csr/NahtaCMG24",
+      "journals/asc/ChauhanSNM24",
+      "conf/icccnt/ChauhanGNM24",
+      "journals/eswa/UpadhyayMC24",
+      "conf/icccnt/ChauhanUNM24",
+      "journals/eaai/SharmaGM23",
+      "journals/csr/ChauhanNMG23",
+      "conf/cit/JainGM23",
+      "conf/icccnt/ChauhanGNM23",
+      "journals/mta/ChauhanMGN22",
+      "journals/asc/SrivastavaMS22",
+      "journals/eswa/NahtaMGC21",
+      "journals/mta/NahtaMGC21",
+      "journals/asc/SrivastavaMS21",
+      "journals/isci/NahtaMGC21",
+      "journals/eswa/ChauhanMGN20",
+      "conf/premi/SharmaGM17",
+      "conf/icacci/YadavM16",
+      "conf/sitis/GuptaAMN11",
+      "conf/semcco/RaniM11",
+      "conf/pakdd/KumarBMRL18",
+      "journals/corr/abs-1803-03664",
+    ],
     defaultAreas: ["hci", "ai"],
   },
   {
@@ -466,6 +499,7 @@ function classifyType(entryName, attributes, venue) {
   if (entryName === "inproceedings") return "conference";
   if (entryName === "proceedings") return "proceedings";
   if (entryName === "incollection") return "book-chapter";
+  if (entryName === "data") return "data";
   if (entryName === "book") return "book";
   if (entryName === "phdthesis") return "phd-thesis";
   if (entryName === "mastersthesis") return "masters-thesis";

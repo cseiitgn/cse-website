@@ -14,7 +14,6 @@ import {
   X,
 } from "lucide-react";
 
-import publicationsData from "@/data/publications/dblp-career-faculty.json";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -26,6 +25,12 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import publicationsData from "@/data/publications/dblp-career-faculty.json";
+import additions from "@/data/publications/faculty-additions.json";
+import {
+  groupPublications,
+  type Publication,
+} from "@/lib/publication-versions";
 
 const ALL = "all";
 const PAGE_SIZE = 40;
@@ -49,10 +54,13 @@ const TYPE_LABELS: Record<string, string> = {
   "phd-thesis": "PhD Thesis",
   "masters-thesis": "Masters Thesis",
   other: "Other",
+  data: "Dataset",
 };
 
 type FacultyProfile = (typeof publicationsData.faculty)[number];
-type Publication = (typeof publicationsData.publications)[number];
+const works = groupPublications(publicationsData.publications, additions);
+const publications = works.flatMap((work) => work.versions);
+type Work = (typeof works)[number];
 
 function areaLabel(area: string) {
   return AREA_LABELS[area] ?? area;
@@ -60,6 +68,11 @@ function areaLabel(area: string) {
 
 function typeLabel(type: string) {
   return TYPE_LABELS[type] ?? type;
+}
+
+// DBLP adds numeric identifiers to disambiguate names in its export.
+function displayName(name: string) {
+  return name.replace(/ \d{4}$/, "");
 }
 
 function profileLabel(url: string) {
@@ -90,57 +103,48 @@ function getPublicationSearchText(
     publication.year,
     publication.type,
     publication.areaKeywords.join(" "),
-    publication.authors.map((author) => author.name).join(" "),
+    publication.authors.map((author) => displayName(author.name)).join(" "),
     publication.facultyIds
       .map((facultyId) => facultyById.get(facultyId)?.name)
       .filter(Boolean)
       .join(" "),
     publication.links.doi,
-    publication.dblpKey,
+    publication.id,
+    publication.links.arxiv,
   ]
     .filter(Boolean)
     .join(" ")
     .toLowerCase();
 }
 
-function getExternalLinks(publication: Publication) {
-  const links = [
-    {
-      label: "DBLP",
-      href: publication.links.dblp,
-    },
-  ];
-
-  if (publication.links.doi) {
-    links.push({
-      label: "DOI",
-      href: publication.links.ee.find((link) => link.includes("doi.org")) ?? "",
-    });
-  }
-
-  if (publication.links.arxiv) {
+function getExternalLinks(publication: Publication, arxiv?: string) {
+  const links: { label: string; href: string }[] = [];
+  const { dblp, doi, ee } = publication.links;
+  if (dblp) links.push({ label: "DBLP", href: dblp });
+  if (doi && !publication.links.arxiv)
+    links.push({ label: "DOI", href: "https://doi.org/" + doi });
+  if (arxiv)
     links.push({
       label: "arXiv",
-      href: publication.links.arxiv,
+      href: arxiv.replace(
+        /^https?:\/\/doi\.org\/10\.48550\/arxiv\./i,
+        "https://arxiv.org/abs/",
+      ),
     });
-  }
-
-  const fallbackLink = publication.links.ee.find(
-    (link) =>
-      link &&
-      !link.includes("doi.org") &&
-      link !== publication.links.arxiv &&
-      link !== publication.links.dblp,
+  const fullText = ee.find(
+    (url) =>
+      url &&
+      !url.includes("doi.org") &&
+      url !== arxiv &&
+      url !== dblp &&
+      !url.includes("wikidata.org"),
   );
+  if (fullText) links.push({ label: "Full Text", href: fullText });
+  return links;
+}
 
-  if (fallbackLink) {
-    links.push({
-      label: "Full Text",
-      href: fallbackLink,
-    });
-  }
-
-  return links.filter((link) => link.href);
+function recordUrl(p: Publication) {
+  return p.links.dblp ?? p.links.ee[0];
 }
 
 function SearchableFilter({
@@ -253,24 +257,32 @@ function SearchableFilter({
 
 function PublicationCard({
   publication,
+  work,
   facultyById,
   onSelectArea,
   onSelectFaculty,
 }: {
   publication: Publication;
+  work: Work;
   facultyById: Map<string, FacultyProfile>;
   onSelectArea: (area: string) => void;
   onSelectFaculty: (facultyId: string) => void;
 }) {
   const faculty = publication.facultyIds
     .map((facultyId) => facultyById.get(facultyId))
-    .filter(Boolean);
-  const links = getExternalLinks(publication);
+    .filter((member) => member !== undefined);
+  const arxiv =
+    publication.links.arxiv ??
+    work.versions.find((p) => p.links.arxiv)?.links.arxiv;
+  const links = getExternalLinks(publication, arxiv);
+  const otherVersions = work.versions.filter(
+    (p) => p !== publication && (!p.links.arxiv || p.links.arxiv !== arxiv),
+  );
 
   return (
     <Card className="gap-0 rounded-lg p-5">
       <div className="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
-        <div className="min-w-0 space-y-3">
+        <div className="min-w-0 space-y-3 [overflow-wrap:anywhere]">
           <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
             {publication.year && (
               <span className="inline-flex items-center gap-1">
@@ -283,23 +295,42 @@ function PublicationCard({
               {typeLabel(publication.type)}
             </span>
             {publication.venue && (
-              <span className="min-w-0 truncate">{publication.venue}</span>
+              <span className="min-w-0">{publication.venue}</span>
             )}
           </div>
 
           <a
-            href={publication.links.dblp}
+            href={recordUrl(publication)}
             target="_blank"
             rel="noopener noreferrer"
             className="group/title inline-flex items-start gap-2 text-base font-semibold leading-snug hover:text-primary"
           >
             {publication.title}
-
           </a>
 
           <p className="text-sm leading-relaxed text-muted-foreground">
-            {publication.authors.map((author) => author.name).join(", ")}
+            {publication.authors
+              .map((author) => displayName(author.name))
+              .join(", ")}
           </p>
+
+          {otherVersions.length > 0 && (
+            <div className="flex flex-wrap gap-x-3 gap-y-1 text-sm text-muted-foreground">
+              <span>Also available in</span>
+              {otherVersions.map((p) => (
+                <a
+                  key={p.id}
+                  href={recordUrl(p)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary underline underline-offset-4"
+                  title={p.title}
+                >
+                  {p.venue} {p.year}
+                </a>
+              ))}
+            </div>
+          )}
 
           <div className="flex flex-wrap gap-2">
             {faculty.map((member) => (
@@ -364,7 +395,6 @@ export default function PublicationsDirectory() {
   const [isUrlReady, setIsUrlReady] = useState(false);
 
   const faculty = publicationsData.faculty;
-  const publications = publicationsData.publications;
 
   const facultyById = useMemo(
     () => new Map(faculty.map((member) => [member.id, member])),
@@ -379,7 +409,7 @@ export default function PublicationsDirectory() {
           getPublicationSearchText(publication, facultyById),
         ]),
       ),
-    [facultyById, publications],
+    [facultyById],
   );
 
   const years = useMemo(
@@ -391,34 +421,34 @@ export default function PublicationsDirectory() {
       ]
         .sort((a, b) => Number(b) - Number(a))
         .map(String),
-    [publications],
+    [],
   );
 
   const types = useMemo(
     () =>
       [...new Set(publications.map((publication) => publication.type))].sort(),
-    [publications],
+    [],
   );
 
   const areaCounts = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const publication of publications) {
+    for (const publication of works) {
       for (const area of publication.areaKeywords) {
         counts.set(area, (counts.get(area) ?? 0) + 1);
       }
     }
     return counts;
-  }, [publications]);
+  }, []);
 
   const facultyCounts = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const publication of publications) {
+    for (const publication of works) {
       for (const facultyId of publication.facultyIds) {
         counts.set(facultyId, (counts.get(facultyId) ?? 0) + 1);
       }
     }
     return counts;
-  }, [publications]);
+  }, []);
 
   const facultyOptions = useMemo(
     () => [
@@ -489,43 +519,33 @@ export default function PublicationsDirectory() {
   const filteredPublications = useMemo(() => {
     const normalizedQuery = query.trim().toLowerCase();
 
-    return publications.filter((publication) => {
-      if (
-        normalizedQuery &&
-        !publicationSearchText.get(publication.id)?.includes(normalizedQuery)
-      ) {
-        return false;
-      }
-
-      if (
-        selectedFaculty !== ALL &&
-        !publication.facultyIds.includes(selectedFaculty)
-      ) {
-        return false;
-      }
-
-      if (
-        selectedArea !== ALL &&
-        !publication.areaKeywords.includes(selectedArea)
-      ) {
-        return false;
-      }
-
-      if (selectedType !== ALL && publication.type !== selectedType) {
-        return false;
-      }
-
-      if (
-        selectedYear !== ALL &&
-        String(publication.year ?? "") !== selectedYear
-      ) {
-        return false;
-      }
-
-      return true;
-    });
+    return works
+      .flatMap((work) => {
+        // Match type and year on the same version. Show that citation first
+        // while retaining links to its other versions.
+        const publication = work.versions.find(
+          (p) =>
+            (selectedType === ALL || p.type === selectedType) &&
+            (selectedYear === ALL || String(p.year) === selectedYear) &&
+            (selectedArea === ALL || p.areaKeywords.includes(selectedArea)) &&
+            (selectedFaculty === ALL || p.facultyIds.includes(selectedFaculty)),
+        );
+        if (
+          !publication ||
+          (normalizedQuery &&
+            !work.versions.some((p) =>
+              publicationSearchText.get(p.id)?.includes(normalizedQuery),
+            ))
+        )
+          return [];
+        return [{ work, publication }];
+      })
+      .sort(
+        (a, b) =>
+          b.publication.year - a.publication.year ||
+          a.publication.title.localeCompare(b.publication.title),
+      );
   }, [
-    publications,
     publicationSearchText,
     query,
     selectedArea,
@@ -572,7 +592,7 @@ export default function PublicationsDirectory() {
           <div className="max-w-3xl">
             <div className="mb-4 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs text-muted-foreground">
               <Database className="size-3.5" />
-              Last updated{" "}
+              DBLP snapshot{" "}
               {new Date(publicationsData.generatedAt).toLocaleDateString(
                 "en-IN",
                 {
@@ -586,13 +606,10 @@ export default function PublicationsDirectory() {
           </div>
 
           <div className="mt-8 rounded-lg border bg-background/80 p-4 text-sm leading-relaxed text-muted-foreground">
-            Most of the data on this page is fetched directly from DBLP. It
-            includes publications in all formats, including preprints.
-            Publications that are not indexed by DBLP may not show up here. DBLP
-            exports are author-based, not affiliation-at-publication-time
-            records, so some entries may include work from before or outside IIT
-            Gandhinagar. If you notice any errors or anything that is amiss,
-            please{" "}
+            We group matching versions of a paper under one entry. The list
+            draws on DBLP and faculty submissions and includes work by faculty
+            before they joined IIT Gandhinagar. If a paper is missing or
+            misattributed, please{" "}
             <a
               className="text-primary underline-offset-4 hover:underline"
               href="/about/contact"
@@ -606,7 +623,7 @@ export default function PublicationsDirectory() {
 
       <section className="border-y bg-muted/20">
         <div className="container py-5">
-          <div className="grid gap-3 lg:grid-cols-[minmax(16rem,1fr)_12rem_11rem_11rem_8rem_auto]">
+          <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-[minmax(14rem,1fr)_14rem_10rem_10rem_8rem_auto]">
             <div className="relative">
               <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
               <Input
@@ -719,7 +736,7 @@ export default function PublicationsDirectory() {
         <div className="container">
           {selectedFacultyProfile && (
             <div className="mb-6 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
-              <span>{selectedFacultyProfile.dblpName}</span>
+              <span>{selectedFacultyProfile.name}</span>
               <Button asChild variant="link" size="sm" className="h-auto p-0">
                 <a
                   href={selectedFacultyProfile.dblpPage}
@@ -727,7 +744,6 @@ export default function PublicationsDirectory() {
                   rel="noopener noreferrer"
                 >
                   DBLP Profile
-
                 </a>
               </Button>
               {selectedFacultyProfile.profileUrls.slice(0, 3).map((url) => (
@@ -740,18 +756,22 @@ export default function PublicationsDirectory() {
                 >
                   <a href={url} target="_blank" rel="noopener noreferrer">
                     {profileLabel(url)}
-
                   </a>
                 </Button>
               ))}
             </div>
           )}
 
+          <p role="status" className="mb-4 text-sm text-muted-foreground">
+            {filteredPublications.length}{" "}
+            {filteredPublications.length === 1 ? "work" : "works"}
+          </p>
           <div className="space-y-3">
-            {visiblePublications.map((publication) => (
+            {visiblePublications.map(({ work, publication }) => (
               <PublicationCard
                 key={publication.id}
                 publication={publication}
+                work={work}
                 facultyById={facultyById}
                 onSelectArea={selectArea}
                 onSelectFaculty={selectFaculty}
