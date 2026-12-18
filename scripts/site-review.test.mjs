@@ -65,7 +65,7 @@ test("theme review controls follow the staging-only changelog", () => {
 test("homepage renders content without React and stays within the script budget", () => {
   assert.equal(walk(dom, (n) => n.tagName === "astro-island").length, 0);
   assert.match(home, /Computer Science/);
-  assert.match(home, /Vineeth Chintala/);
+  assert.match(home, /Debajyoti Kar/);
   assert.equal(
     walk(dom, (n) => n.tagName === "link" && attr(n, "as") === "font").length,
     2,
@@ -382,16 +382,35 @@ test('breadcrumbs retain a Home link and the section hierarchy', () => {
 });
 
 
+test('seminar archive separates both Ramadas lectures and uses corrected schedules', () => {
+  const page = parse(read('dist/updates/seminars/index.html'));
+  const cards = walk(page, n => attr(n, 'data-seminar-card') !== undefined);
+  const byId = new Map(cards.map(card => [attr(card, 'id'), content(card)]));
+  assert.equal(byId.size, cards.length);
+  for (const [id, date, time, room] of [
+    ['ramadas-llm-lecture-1', '18 Nov', '10:00–11:20 am', '7/201'],
+    ['ramadas-llm-lecture-2', '19 Nov', '10:00–11:20 am', '7/207'],
+    ['vineeth-balasubramanian-reasoning', '7 Aug', '10:00 am', '11/101'],
+    ['abhishek-mishra-privacy-teaching', '11 Jun', '4:00 pm', '13/126'],
+    ['aditya-anand-staged-analysis-teaching', '8 Oct', '4:00 pm', '13/126'],
+  ]) {
+    const card = byId.get(id + '-2026');
+    for (const field of [date + ' 2026', time + ' IST', 'AB ' + room]) {
+      assert.ok(card?.includes(field), id + ' missing ' + field);
+    }
+  }
+});
+
 test('visitors includes recent seminar speakers, links to talks, and identifies online talks', () => {
   const page = parse(read('dist/people/visitors/index.html'));
   const main = walk(page, n => n.tagName === 'main')[0];
   const rows = walk(main, n => n.tagName === 'article');
-  assert.equal(rows.length, 56);
+  assert.equal(rows.length, 67);
   assert.equal(rows.filter(row => content(row).includes('VenkataKeerthy')).length, 1);
   const dates = rows.map(row => attr(walk(row, n => n.tagName === 'time')[0], 'datetime'));
-  assert.equal(dates[0], '2026-09-10');
+  assert.equal(dates[0], '2026-12-15');
   assert.deepEqual(dates, [...dates].sort().reverse());
-  assert.equal(dates.filter(date => date > '2026-03-27').length, 13);
+  assert.equal(dates.filter(date => date > '2026-03-27').length, 23);
   for (const name of ['Vineeth Chintala', 'Ambarish Ojha', 'Ranjani Krishnan', 'Arnav Gupta', 'Mainack Mondal', 'Devashree Tripathy']) assert.ok(rows.some(row => content(row).includes(name)), name);
   const seminars = parse(read('dist/updates/seminars/index.html'));
   const ids = new Set(walk(seminars, n => attr(n, 'id')).map(n => attr(n, 'id')));
