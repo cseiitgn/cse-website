@@ -27,7 +27,7 @@ export const NAV_LINKS: NavItem[] = [
       {
         label: "Administration",
         href: "/about/administration",
-        description: "Roles and responsibilities of committees",
+        description: "Department leadership and committee responsibilities",
       },
       {
         label: "Facilities",

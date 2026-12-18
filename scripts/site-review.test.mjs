@@ -13,6 +13,29 @@ const walk = (node, predicate) => [
 const home = read("dist/index.html");
 const dom = parse(home);
 
+test("retired Events and Leadership pages redirect without shadowing live pages", () => {
+  const redirects = read("dist/_redirects").split(/\r?\n/);
+  const sitemap = read("dist/sitemap-0.xml");
+  for (const [oldPath, destination] of [
+    ["/events", "/updates/events/"],
+    ["/about/leadership", "/about/administration/"],
+  ]) {
+    for (const suffix of ["", "/", "/index.html"]) {
+      assert.ok(redirects.includes(`${oldPath}${suffix} ${destination} 301`));
+    }
+    assert.ok(!fs.existsSync(`dist${oldPath}/index.html`));
+    assert.ok(!sitemap.includes(`<loc>https://cse.iitgn.ac.in${oldPath}/</loc>`));
+    assert.ok(sitemap.includes(`<loc>https://cse.iitgn.ac.in${destination}</loc>`));
+    assert.doesNotMatch(read(`dist${destination}index.html`), /Coming Soon/);
+  }
+  assert.ok(fs.existsSync("dist/events/theory-day-2026/index.html"));
+  const searchItems = walk(dom, n => attr(n, "data-search-item") !== undefined);
+  for (const [term, href] of [["Events", "/updates/events"], ["Leadership", "/about/administration"]]) {
+    const item = searchItems.find(n => walk(n, a => attr(a, "href") === href).length);
+    assert.ok(item && walk(item, n => n.value?.toLowerCase().includes(term.toLowerCase())).length);
+  }
+});
+
 test("homepage starts with the class photograph and defers other images", () => {
   const hero = walk(dom, n => n.tagName === "figure" && attr(n, "class") === "hero-photo")[0];
   const photos = walk(hero, n => n.tagName === "img");

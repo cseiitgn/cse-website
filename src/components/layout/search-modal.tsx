@@ -21,10 +21,10 @@ const PAGES = [
   { title: 'Labs & Groups', href: '/research/labs', section: 'Research' },
   { title: 'Publications', href: '/research/publications', section: 'Research' },
   { title: 'News', href: '/news', section: 'Updates' },
-  { title: 'Events', href: '/events', section: 'Updates' },
+  { title: 'Events', href: '/updates/events', section: 'Updates' },
   { title: 'Blog', href: '/blog', section: 'Updates' },
   { title: 'About', href: '/about', section: 'About' },
-  { title: 'Leadership', href: '/about/leadership', section: 'About' },
+  { title: 'Administration & Leadership', href: '/about/administration', section: 'About' },
   { title: 'Contact', href: '/about/contact', section: 'About' },
   { title: 'Careers', href: '/about/careers', section: 'Careers' },
 ];

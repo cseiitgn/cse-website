@@ -1,3 +1,9 @@
+/events /updates/events/ 301
+/events/ /updates/events/ 301
+/events/index.html /updates/events/ 301
+/about/leadership /about/administration/ 301
+/about/leadership/ /about/administration/ 301
+/about/leadership/index.html /about/administration/ 301
 /hpc /facilities/singularity 301
 /hpc/ /facilities/singularity 301
 /hpc/index.html /facilities/singularity 301
